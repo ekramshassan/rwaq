@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رواق — معرض الفن المعاصر</title>
+<meta name="claude:search" content="موقع بسيط لمعرض فني تخيلي باسم رواق، باللغة العربية واتجاه من اليمين لليسار. يعرض المعرض الحالي، ومعرض أعمال قابل للتصفية مع نافذة تكبير، والمعارض القادمة، ومعلومات الزيارة والتذاكر، ونموذج اشتراك في النشرة. تصميم بحقول لونية زرقاء كوبالت وأبيض ولمسة برتقالية، يشبه مواقع المتاحف والجاليريهات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1020);--ink:light-dark(#15161c,#eef0f7);--mute:light-dark(#5b5f6e,#a6abc0);--blue:#1f3fd1;--blue-d:light-dark(#1f3fd1,#2a46c9);--acc:#ff5a36;--line:light-dark(#e3e5ec,#262a44);--panel:light-dark(#f2f4fb,#161a30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Tajawal",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi","Tajawal",sans-serif;line-height:1.15;margin:0;font-weight:600}
+h2{font-size:clamp(30px,4.2vw,46px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font:700 16px "Tajawal",sans-serif;text-decoration:none;border:2px solid currentColor;cursor:pointer;background:transparent;color:inherit}
+.btn.fill{background:var(--acc);border-color:var(--acc);color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+.note{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--blue);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{font:700 26px "Reem Kufi",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--acc);display:block}
+nav{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto}
+nav a{padding:10px 12px;text-decoration:none;white-space:nowrap;border-radius:8px;font-weight:500}
+nav a:hover{background:rgba(255,255,255,.12)}
+@media(max-width:760px){nav a:not(.keep){display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><i></i>رواق</a>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#now">المعرض الحالي</a>
+      <a href="#works">الأعمال</a>
+      <a href="#next">القادم</a>
+      <a class="keep" href="#visit">الزيارة</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding-block:clamp(28px,5vw,64px) clamp(40px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero .kick{font-weight:700;color:#ffd2c7;margin:0 0 14px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);line-height:1.05}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);max-width:34ch;margin:20px 0 28px;color:#dfe5ff}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.25)}
+.hero .meta b{display:block;font:600 22px "Reem Kufi",sans-serif}
+.hero .meta span{font-size:14px;color:#c7d0ff}
+.frame{position:relative;background:#f6f3ee;padding:clamp(14px,2.2vw,26px);box-shadow:0 30px 60px rgba(5,10,60,.45)}
+.frame svg{display:block;width:100%;height:auto}
+.frame figcaption{position:absolute;inset-block-end:-18px;inset-inline-start:22px;background:#fff;color:#15161c;padding:10px 16px;font-size:14px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.frame figcaption b{font-weight:700}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.frame{order:-1}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="kick">المعرض الحالي · ٢٠ نوفمبر — ٢٨ فبراير</p>
+      <h1>ضوءٌ على الجدار</h1>
+      <p class="lead">أربعة عشر فنانًا من العالم العربي يعيدون التفكير في اللون والمساحة، من التجريد الهندسي إلى الخط المتحرّر.</p>
+      <div class="acts">
+        <a class="btn fill" href="#visit">احجز زيارتك</a>
+        <a class="btn" href="#works">تصفّح الأعمال</a>
+      </div>
+      <div class="meta">
+        <div><b>٤٢</b><span>عملًا فنيًا</span></div>
+        <div><b>١٤</b><span>فنانًا</span></div>
+        <div><b>٣</b><span>قاعات عرض</span></div>
+      </div>
+    </div>
+    <figure class="frame" style="margin:0">
+      <svg viewBox="0 0 600 460" role="img" aria-label="لوحة تجريدية: دائرة برتقالية كبيرة فوق مستطيلات زرقاء ورملية وخطوط سوداء">
+        <rect width="600" height="460" fill="#efe9df"/>
+        <rect x="0" y="250" width="600" height="210" fill="#1f3fd1"/>
+        <rect x="60" y="300" width="210" height="160" fill="#0f1a5c"/>
+        <circle cx="390" cy="210" r="130" fill="#ff5a36"/>
+        <circle cx="390" cy="210" r="130" fill="none" stroke="#15161c" stroke-width="3"/>
+        <rect x="330" y="250" width="270" height="210" fill="#1f3fd1" opacity=".88"/>
+        <path d="M40 120 Q180 40 300 140 T560 90" fill="none" stroke="#15161c" stroke-width="5" stroke-linecap="round"/>
+        <path d="M40 150 Q180 70 300 170 T560 120" fill="none" stroke="#15161c" stroke-width="2" stroke-linecap="round"/>
+        <rect x="470" y="40" width="70" height="70" fill="#f2c14e"/>
+        <circle cx="150" cy="380" r="34" fill="#f6f3ee"/>
+        <line x1="0" y1="250" x2="600" y2="250" stroke="#15161c" stroke-width="2"/>
+      </svg>
+      <figcaption><b>«شمس الظهيرة»</b> — ليلى منصور، أكريليك على قماش</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.now{padding-block:clamp(56px,8vw,104px)}
+.now .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.now p{color:var(--mute);margin:18px 0 0;max-width:62ch}
+.halls{display:grid;gap:12px}
+.hall{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;padding:18px 20px;background:var(--panel);border-radius:14px}
+.hall i{width:52px;height:52px;border-radius:12px;display:block}
+.hall h3{font-size:20px}
+.hall span{font-size:15px;color:var(--mute)}
+@media(max-width:820px){.now .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="now" id="now">
+  <div class="wrap">
+    <div>
+      <h2>عن المعرض</h2>
+      <p>يتتبّع «ضوءٌ على الجدار» كيف يتحوّل الضوء إلى مادة فنية: لونًا يُصبّ في مساحات صافية، وظلًّا يصنع الحجم، وخطًّا يكتب الحركة. يمرّ الزائر بثلاث قاعات، كل منها تقترح طريقة مختلفة للنظر.</p>
+      <p>يرافق المعرض برنامج من الجولات المصحوبة بمرشد كل سبت، وورش رسم مفتوحة للعائلات في أول جمعة من كل شهر.</p>
+      <p class="note">المعرض والفنانون والأعمال في هذا الموقع محتوى تجريبي للعرض.</p>
+    </div>
+    <div class="halls">
+      <div class="hall"><i style="background:#1f3fd1"></i><div><h3>القاعة الأولى · الهندسة</h3><span>تجريد بالمربع والدائرة والإيقاع المنتظم</span></div></div>
+      <div class="hall"><i style="background:#ff5a36"></i><div><h3>القاعة الثانية · اللون</h3><span>حقول لونية واسعة وتدرّجات الضوء</span></div></div>
+      <div class="hall"><i style="background:#15161c"></i><div><h3>القاعة الثالثة · الخط</h3><span>الحرف العربي متحرّرًا من النص</span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.works{background:var(--panel);padding-block:clamp(56px,8vw,104px)}
+.works .top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:28px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 16px "Tajawal",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:clamp(16px,2.4vw,28px)}
+.card{all:unset;cursor:pointer;display:block;background:var(--bg);border-radius:4px;overflow:hidden;transition:transform .25s}
+.card:hover{transform:translateY(-4px)}
+.card:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.card .art{background:#f6f3ee;padding:14px}
+.card svg{display:block;width:100%;height:auto}
+.card .cap{padding:14px 16px 18px}
+.card h3{font-size:19px}
+.card p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+</style>
+<section class="works" id="works">
+  <div class="wrap">
+    <div class="top">
+      <h2>أعمال من المعرض</h2>
+      <div class="chips" role="group" aria-label="تصفية حسب القاعة" id="chips"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+dialog{border:0;padding:0;max-width:min(920px,94vw);width:100%;background:var(--bg);color:var(--ink);border-radius:8px}
+dialog::backdrop{background:rgba(6,10,40,.78)}
+.lb{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.lb .art{background:#f6f3ee;padding:22px;display:flex;align-items:center}
+.lb .art svg{width:100%;height:auto;display:block}
+.lb .info{padding:28px;display:flex;flex-direction:column;gap:10px}
+.lb h3{font-size:28px}
+.lb dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:8px 0 0;font-size:15px}
+.lb dt{color:var(--mute)}.lb dd{margin:0}
+.lb .row{display:flex;gap:10px;margin-top:auto;padding-top:14px}
+.icon{min-width:44px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+@media(max-width:700px){.lb{grid-template-columns:minmax(0,1fr)}}
+</style>
+<dialog id="lb" aria-labelledby="lbt">
+  <div class="lb">
+    <div class="art" id="lba"></div>
+    <div class="info">
+      <h3 id="lbt"></h3>
+      <div id="lba2" style="color:var(--mute)"></div>
+      <dl id="lbd"></dl>
+      <div class="row">
+        <button class="icon" id="prev" aria-label="العمل السابق">→</button>
+        <button class="icon" id="next" aria-label="العمل التالي">←</button>
+        <button class="btn" id="close" style="margin-inline-start:auto;min-height:44px">إغلاق</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<style>
+.next{padding-block:clamp(56px,8vw,104px)}
+.next h2{margin-bottom:28px}
+.ev{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:clamp(14px,3vw,36px);align-items:center;padding-block:24px;border-top:1px solid var(--line)}
+.ev:last-child{border-bottom:1px solid var(--line)}
+.ev .d{font:600 20px "Reem Kufi",sans-serif;color:var(--blue)}
+:root[data-theme=dark] .ev .d{color:#8fa2ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ev .d{color:#8fa2ff}}
+.ev h3{font-size:clamp(21px,2.4vw,26px)}
+.ev p{margin:4px 0 0;color:var(--mute);font-size:16px}
+.tag{font-size:14px;font-weight:700;padding:6px 14px;border-radius:999px;background:var(--panel);white-space:nowrap}
+.tag.hot{background:var(--acc);color:#fff}
+@media(max-width:640px){.ev{grid-template-columns:minmax(0,1fr)}.ev .tag{justify-self:start}}
+</style>
+<section class="next" id="next">
+  <div class="wrap">
+    <h2>المعارض القادمة</h2>
+    <div id="events"></div>
+  </div>
+</section>
+
+<style>
+.visit{background:var(--blue);color:#fff;padding-block:clamp(56px,8vw,104px)}
+.visit .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.visit h2{grid-column:1/-1}
+.vbox{border-top:2px solid rgba(255,255,255,.35);padding-top:18px}
+.vbox h3{font-size:22px;margin-bottom:12px}
+.vbox table{width:100%;border-collapse:collapse;font-size:16px}
+.vbox td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.vbox td:last-child{text-align:end;font-weight:700}
+.vbox p{margin:0 0 8px;color:#dfe5ff}
+@media(max-width:860px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2>خطّط لزيارتك</h2>
+    <div class="vbox">
+      <h3>المواعيد</h3>
+      <table>
+        <tr><td>السبت — الخميس</td><td>١٠ص — ٨م</td></tr>
+        <tr><td>الجمعة</td><td>٢م — ١٠م</td></tr>
+        <tr><td>آخر دخول</td><td>قبل الإغلاق بساعة</td></tr>
+      </table>
+    </div>
+    <div class="vbox">
+      <h3>التذاكر</h3>
+      <table>
+        <tr><td>الكبار</td><td>٨٠ ج.م</td></tr>
+        <tr><td>الطلاب</td><td>٤٠ ج.م</td></tr>
+        <tr><td>أقل من ١٢ سنة</td><td>مجانًا</td></tr>
+      </table>
+    </div>
+    <div class="vbox">
+      <h3>العنوان</h3>
+      <p>١٢ شارع الفنون، الزمالك، القاهرة</p>
+      <p>هاتف: ٠٢٢٧٣٥٠٠٠٠</p>
+      <p>البريد: visit@riwaq.example</p>
+      <p class="note" style="color:#c7d0ff">بيانات تجريبية للعرض.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.news{padding-block:clamp(56px,8vw,96px)}
+.news .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.news p{color:var(--mute);margin:12px 0 0}
+form{display:flex;gap:10px;flex-wrap:wrap}
+form label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+form input{flex:1 1 240px;min-height:52px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:16px "Tajawal",sans-serif}
+form input[aria-invalid=true]{border-color:var(--acc)}
+.msg{flex-basis:100%;margin:4px 6px 0;font-size:15px;min-height:1.4em}
+@media(max-width:760px){.news .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding-block:26px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+<section class="news">
+  <div class="wrap">
+    <div>
+      <h2>كن أول من يعرف</h2>
+      <p>افتتاحات المعارض، دعوات الجولات الخاصة، ومواعيد الورش — رسالة واحدة في الشهر.</p>
+    </div>
+    <form id="f" novalidate>
+      <label for="em">البريد الإلكتروني</label>
+      <input id="em" type="email" placeholder="بريدك الإلكتروني" dir="ltr" style="text-align:right" autocomplete="email">
+      <button class="btn fill" type="submit">اشترك</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© ٢٠٢٦ رواق للفن المعاصر</span>
+    <span>نموذج موقع تجريبي — المحتوى للعرض فقط</span>
+  </div>
+</footer>
+
+<script>
+{
+const P={blue:'#1f3fd1',navy:'#0f1a5c',acc:'#ff5a36',ink:'#15161c',sand:'#efe9df',gold:'#f2c14e',sky:'#9fb4ff',rose:'#f4a7a0'};
+const art={
+  grid:(a,b,c)=>{let s='';for(let i=0;i<4;i++)for(let j=0;j<4;j++){const k=(i*3+j*5)%7;s+=`<rect x="${30+j*85}" y="${30+i*85}" width="75" height="75" fill="${k<2?a:k<4?b:k==4?c:P.sand}"/>`;if(k==6)s+=`<circle cx="${67+j*85}" cy="${67+i*85}" r="26" fill="${a}"/>`}return s},
+  circles:(a,b,c)=>`<rect width="400" height="400" fill="${P.sand}"/><circle cx="200" cy="210" r="150" fill="${a}"/><circle cx="200" cy="210" r="95" fill="${b}"/><circle cx="235" cy="180" r="40" fill="${c}"/><line x1="40" y1="360" x2="360" y2="360" stroke="${P.ink}" stroke-width="4"/>`,
+  field:(a,b,c)=>`<rect width="400" height="400" fill="${a}"/><rect x="40" y="40" width="320" height="190" fill="${b}"/><rect x="40" y="250" width="320" height="110" fill="${c}" opacity=".9"/>`,
+  waves:(a,b,c)=>{let s=`<rect width="400" height="400" fill="${P.sand}"/>`;for(let i=0;i<7;i++)s+=`<path d="M0 ${70+i*45} Q100 ${30+i*45} 200 ${70+i*45} T400 ${70+i*45}" fill="none" stroke="${[a,b,c][i%3]}" stroke-width="${i%2?6:14}" stroke-linecap="round"/>`;return s},
+  stroke:(a,b,c)=>`<rect width="400" height="400" fill="${P.sand}"/><path d="M330 90 C250 60 120 80 90 170 C60 260 200 250 230 300 C255 340 170 360 80 345" fill="none" stroke="${a}" stroke-width="30" stroke-linecap="round"/><circle cx="320" cy="300" r="22" fill="${c}"/><path d="M300 150 L340 200" stroke="${b}" stroke-width="12" stroke-linecap="round"/>`,
+  arch:(a,b,c)=>`<rect width="400" height="400" fill="${a}"/><path d="M110 360 V190 A90 90 0 0 1 290 190 V360 Z" fill="${b}"/><path d="M160 360 V220 A40 40 0 0 1 240 220 V360 Z" fill="${c}"/><circle cx="200" cy="110" r="14" fill="${P.sand}"/>`
+};
+const W=[
+ {t:'إيقاع مربّع',a:'سليم حدّاد',y:'٢٠٢٤',m:'أكريليك على قماش',s:'١٢٠×١٢٠ سم',h:'geo',f:'grid',c:[P.blue,P.navy,P.acc]},
+ {t:'شمس الظهيرة',a:'ليلى منصور',y:'٢٠٢٥',m:'أكريليك على قماش',s:'١٥٠×١١٥ سم',h:'color',f:'circles',c:[P.acc,P.gold,P.ink]},
+ {t:'نون',a:'يوسف العطّار',y:'٢٠٢٣',m:'حبر على ورق قطني',s:'٧٠×٧٠ سم',h:'line',f:'stroke',c:[P.ink,P.blue,P.acc]},
+ {t:'أفق أزرق',a:'نور الهاشمي',y:'٢٠٢٥',m:'زيت على قماش',s:'١٨٠×١٢٠ سم',h:'color',f:'field',c:[P.navy,P.blue,P.sky]},
+ {t:'بوابة',a:'سليم حدّاد',y:'٢٠٢٥',m:'طباعة حريرية',s:'٥٠×٧٠ سم',h:'geo',f:'arch',c:[P.blue,P.acc,P.ink]},
+ {t:'موج الحروف',a:'يوسف العطّار',y:'٢٠٢٤',m:'حبر وأكريليك',s:'١٠٠×٨٠ سم',h:'line',f:'waves',c:[P.ink,P.acc,P.blue]},
+ {t:'مدار',a:'ريم الدوسري',y:'٢٠٢٤',m:'أكريليك على خشب',s:'٩٠×٩٠ سم',h:'geo',f:'circles',c:[P.blue,P.sand,P.acc]},
+ {t:'غروب على الجدار',a:'ليلى منصور',y:'٢٠٢٦',m:'زيت على قماش',s:'١٦٠×١٢٠ سم',h:'color',f:'field',c:[P.acc,P.rose,P.gold]}
+];
+const H={all:'الكل',geo:'الهندسة',color:'اللون',line:'الخط'};
+const svg=w=>`<svg viewBox="0 0 400 400" role="img" aria-label="${w.t}، ${w.a}"><rect width="400" height="400" fill="${P.sand}"/>${art[w.f](...w.c)}</svg>`;
+const grid=document.getElementById('grid'),chips=document.getElementById('chips');
+let cur='all',list=W,idx=0;
+let saved;try{saved=localStorage.getItem('riwaq-hall')}catch(e){}
+if(saved&&H[saved])cur=saved;
+function renderChips(){chips.innerHTML=Object.keys(H).map(k=>`<button class="chip" data-k="${k}" aria-pressed="${k==cur}">${H[k]}</button>`).join('')}
+function render(){
+  list=cur=='all'?W:W.filter(w=>w.h==cur);
+  grid.innerHTML=list.length?list.map((w,i)=>`<button class="card" data-i="${i}"><div class="art">${svg(w)}</div><div class="cap"><h3>${w.t}</h3><p>${w.a} · ${w.y}</p></div></button>`).join(''):'<p class="empty">لا توجد أعمال في هذه القاعة.</p>';
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;try{localStorage.setItem('riwaq-hall',cur)}catch(e){}renderChips();render()});
+const lb=document.getElementById('lb');
+function show(i){idx=(i+list.length)%list.length;const w=list[idx];
+  document.getElementById('lba').innerHTML=svg(w);
+  document.getElementById('lbt').textContent=w.t;
+  document.getElementById('lba2').textContent=w.a;
+  document.getElementById('lbd').innerHTML=`<dt>السنة</dt><dd>${w.y}</dd><dt>الخامة</dt><dd>${w.m}</dd><dt>المقاس</dt><dd>${w.s}</dd><dt>القاعة</dt><dd>${H[w.h]}</dd>`;}
+grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;show(+c.dataset.i);lb.showModal()});
+document.getElementById('prev').onclick=()=>show(idx-1);
+document.getElementById('next').onclick=()=>show(idx+1);
+document.getElementById('close').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target==lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key=='ArrowLeft')show(idx+1);if(e.key=='ArrowRight')show(idx-1)});
+renderChips();render();
+
+const E=[
+ {d:'٨ مارس ٢٠٢٧',t:'ذاكرة المدن',p:'تصوير فوتوغرافي يوثّق تحوّلات الشوارع والأسطح في خمس مدن عربية.',g:'افتتاح قريب',hot:1},
+ {d:'١٥ أبريل ٢٠٢٧',t:'خزف وطين',p:'أعمال نحتية وخزفية تجمع الحرفة التقليدية بالتصميم المعاصر.',g:'المعرض الرئيسي'},
+ {d:'٢٠ مايو ٢٠٢٧',t:'جيل جديد',p:'مختارات من مشاريع تخرّج طلاب كليات الفنون الجميلة.',g:'دخول مجاني'}
+];
+document.getElementById('events').innerHTML=E.map(e=>`<div class="ev"><div class="d">${e.d}</div><div><h3>${e.t}</h3><p>${e.p}</p></div><span class="tag${e.hot?' hot':''}">${e.g}</span></div>`).join('');
+
+const f=document.getElementById('f'),em=document.getElementById('em'),msg=document.getElementById('msg');
+f.addEventListener('submit',e=>{e.preventDefault();
+  const ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim());
+  em.setAttribute('aria-invalid',!ok);
+  msg.style.color=ok?'':'var(--acc)';
+  msg.textContent=ok?'تمام! هذا نموذج تجريبي، لذلك لم يُرسل بريدك إلى أي مكان.':'من فضلك اكتب بريدًا إلكترونيًا صحيحًا.';
+  if(ok)em.value='';});
+}
+</script>
+</body>
+</html>
